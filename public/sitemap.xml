@@ -401,6 +401,118 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://chekcar-sto.com.ua/hyundai-kia</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/hyundai-kia"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/hyundai-kia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/hyundai-kia"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/ru/hyundai-kia</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/hyundai-kia"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/hyundai-kia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/hyundai-kia"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/mazda-mitsubishi</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/mazda-mitsubishi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/mazda-mitsubishi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/mazda-mitsubishi"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/ru/mazda-mitsubishi</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/mazda-mitsubishi"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/mazda-mitsubishi"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/mazda-mitsubishi"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/nissan</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/nissan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/nissan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/nissan"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/ru/nissan</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/nissan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/nissan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/nissan"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/opel</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/opel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/opel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/opel"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/ru/opel</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/opel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/opel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/opel"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/subaru-jeep</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/subaru-jeep"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/subaru-jeep"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/subaru-jeep"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/ru/subaru-jeep</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/subaru-jeep"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/subaru-jeep"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/subaru-jeep"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/volvo</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/volvo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/volvo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/volvo"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/ru/volvo</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/volvo"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/volvo"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/volvo"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/land-rover</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/land-rover"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/land-rover"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/land-rover"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chekcar-sto.com.ua/ru/land-rover</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/land-rover"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/land-rover"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chekcar-sto.com.ua/land-rover"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://chekcar-sto.com.ua/toyota-honda</loc>
     <xhtml:link rel="alternate" hreflang="uk" href="https://chekcar-sto.com.ua/toyota-honda"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://chekcar-sto.com.ua/ru/toyota-honda"/>

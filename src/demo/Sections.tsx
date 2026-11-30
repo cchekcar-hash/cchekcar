@@ -11,6 +11,7 @@ export function Hero({
   text,
   kicker,
   price,
+  prices,
   image = '/assets/opt/hero.webp',
   children,
 }: {
@@ -18,6 +19,7 @@ export function Hero({
   text: string;
   kicker?: string;
   price?: string;
+  prices?: { l: string; p: string }[];
   image?: string;
   children?: ReactNode;
 }) {
@@ -37,7 +39,16 @@ export function Hero({
           {title}
         </h1>
         <p className='mt-5 max-w-xl text-lg text-ink-200 md:text-xl'>{text}</p>
-        {price && (
+        {prices ? (
+          <ul className='mt-5 grid max-w-xl grid-cols-2 gap-2'>
+            {prices.map((x) => (
+              <li key={x.l} className='rounded-xl border border-fire/40 bg-fire/10 px-3 py-2 leading-tight'>
+                <span className='block text-sm font-semibold text-ink-200'>{x.l}</span>
+                <span className='block text-base font-extrabold text-fire'>{x.p}</span>
+              </li>
+            ))}
+          </ul>
+        ) : price && (
           <p className='mt-5 inline-flex rounded-xl border border-fire/40 bg-fire/10 px-4 py-2 text-lg font-extrabold text-fire'>
             {price}
           </p>
@@ -299,10 +310,19 @@ export function Reviews() {
 }
 
 // Monochrome brand logos (Simple Icons) tinted with the theme colour; scrolls as a marquee
+const brandPage: Record<string, string> = {
+  toyota: 'toyota-honda', honda: 'toyota-honda', volkswagen: 'vag', audi: 'vag', skoda: 'vag', bmw: 'bmw', mercedes: 'mercedes',
+  hyundai: 'hyundai-kia', kia: 'hyundai-kia', renault: 'renault-citroen', peugeot: 'renault-citroen', citroen: 'renault-citroen',
+  nissan: 'nissan', mazda: 'mazda-mitsubishi', mitsubishi: 'mazda-mitsubishi', ford: 'ford', volvo: 'volvo', landrover: 'land-rover',
+  subaru: 'subaru-jeep', opel: 'opel',
+};
+
 export function Brands() {
-  const { t } = useLang();
-  const row = brands.map((b) => (
-    <span key={b.slug} className='flex shrink-0 flex-col items-center gap-2 px-5' title={b.name}>
+  const { t, prefix } = useLang();
+  const row = brands.map((b) => {
+    const cls = 'flex shrink-0 flex-col items-center gap-2 px-5';
+    const inner = (
+      <>
       <span
         aria-hidden
         className='block h-9 w-9 bg-ink-200 md:h-10 md:w-10'
@@ -312,8 +332,18 @@ export function Brands() {
         }}
       />
       <span className='text-xs font-semibold text-ink-400'>{b.name}</span>
-    </span>
-  ));
+      </>
+    );
+    return brandPage[b.slug] ? (
+      <Link key={b.slug} to={`${prefix}/${brandPage[b.slug]}`} className={cls} title={b.name}>
+        {inner}
+      </Link>
+    ) : (
+      <span key={b.slug} className={cls} title={b.name}>
+        {inner}
+      </span>
+    );
+  });
   return (
     <section className='border-b border-fg/5 py-8'>
       <p className='mb-5 px-4 text-center text-sm font-bold uppercase tracking-wider text-ink-400'>{t(ui2.brandsTitle)}</p>

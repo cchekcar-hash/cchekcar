@@ -92,10 +92,28 @@ function initTiktok(id: string) {
 }
 /* eslint-enable @typescript-eslint/no-explicit-any */
 
-export function initPixels() {
+// Meta and TikTok scripts are heavy for phones; load them after the first interaction
+// or a few seconds after the page has loaded, so they do not slow down the first screen.
+let loaded = false;
+function loadPixels() {
+  if (loaded) return;
+  loaded = true;
   if (META_ID) initMeta(META_ID);
   if (TIKTOK_ID) initTiktok(TIKTOK_ID);
+  pixelPageView();
+}
+
+export function initPixels() {
   window.pixelTrack = pixelTrack;
+  const events = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+  const go = () => {
+    events.forEach((e) => window.removeEventListener(e, go));
+    loadPixels();
+  };
+  events.forEach((e) => window.addEventListener(e, go, { once: true, passive: true }));
+  const later = () => setTimeout(go, 3500);
+  if (document.readyState === 'complete') later();
+  else window.addEventListener('load', later, { once: true });
 }
 
 export function pixelPageView() {
@@ -104,6 +122,7 @@ export function pixelPageView() {
 }
 
 export function pixelTrack(event: string, params: Record<string, unknown> = {}) {
+  loadPixels();
   if (window.fbq) {
     if (metaEvents[event]) window.fbq('track', metaEvents[event], params);
     else window.fbq('trackCustom', event, params);

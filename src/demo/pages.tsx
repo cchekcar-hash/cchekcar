@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { CheckCircle2, AlertTriangle } from 'lucide-react';
-import { commonFaq, priceHint, privacy, services, startPrice, ui, ui2 } from './content';
+import { commonFaq, generalPrices, priceHint, privacy, services, startPrice, ui, ui2 } from './content';
 import { useLang } from './useLang';
 import Layout from './Layout';
 import Seo from './Seo';
@@ -27,7 +27,7 @@ export function HomePage() {
   return (
     <Layout>
       <Seo lang={lang} bare={bare} title={t(ui.homeMetaTitle)} description={t(ui.homeMetaDescription)} faq={faq} />
-      <Hero kicker={t(ui2.heroKicker)} title={t(ui2.heroTitle)} text={t(ui2.heroText)} price={t({ uk: 'Діагностика від 500 грн', ru: 'Диагностика от 500 грн' })} />
+      <Hero kicker={t(ui2.heroKicker)} title={t(ui2.heroTitle)} text={t(ui2.heroText)} prices={generalPrices.map((x) => ({ l: t(x.l), p: t(x.p) }))} />
       <Brands />
       <SymptomPicker />
       <ServicesGrid />
@@ -61,7 +61,7 @@ export function ServicePage() {
         description={t(service.metaDescription)}
         faq={faq}
       />
-      <Hero kicker={t(ui2.heroKicker)} title={t(service.h1)} text={t(service.intro)} price={priceHint[service.slug] ? t(priceHint[service.slug]) : startPrice[service.slug] ? price(service.slug) : undefined}>
+      <Hero kicker={t(ui2.heroKicker)} title={t(service.h1)} text={t(service.intro)} prices={service.general ? generalPrices.map((x) => ({ l: t(x.l), p: t(x.p) })) : undefined} price={priceHint[service.slug] ? t(priceHint[service.slug]) : startPrice[service.slug] ? price(service.slug) : undefined}>
         <nav className='mb-4 text-sm text-ink-400'>
           <Link to={prefix || '/'} className='hover:text-fg'>
             ChekCar
